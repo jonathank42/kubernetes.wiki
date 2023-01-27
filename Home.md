@@ -1,4 +1,4 @@
-    qm create 300 --name kinetic-cloud --memory 4096 --sockets 1 --cores 2 --net0 virtio,bridge=vmbr0
+    qm create 300 --name kinetic-cloud --memory 4096 --sockets 1 --cores 2 --net0 virtio,bridge=vmbr0,tag=30
     qm set 300 --agent enabled=1
     wget https://cloud-images.ubuntu.com/kinetic/current/kinetic-server-cloudimg-amd64.img
     qm importdisk 300 kinetic-server-cloudimg-amd64.img slow
